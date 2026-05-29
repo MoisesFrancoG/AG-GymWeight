@@ -1,0 +1,7 @@
+numpy
+matplotlib
+streamlit
+plotly
+pandas
+streamlit-drawable-canvas
+Pillow
